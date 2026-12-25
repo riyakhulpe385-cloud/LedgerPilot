@@ -21,3 +21,7 @@ env/
 # Editors
 .vscode/
 .idea/
+
+# Encryption keys and generated logs
+*.key
+audit_log.jsonl
